@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://treeservice-saginawtx.onrender.com/sitemap.xml
